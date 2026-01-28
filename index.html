@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Verdana, sans-serif;
+      background-color: #da7474;
+    }
+
+    .wrapper {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background-color: #9e6464;
+      padding: 25px;
+      width: 320px;
+      border-radius: 6px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    input, output {
+      width: 100%;
+      margin-top: 6px;
+      padding: 7px;
+      box-sizing: border-box;
+    }
+
+    input[type="range"] {
+      padding: 0;
+    }
+
+    output {
+      width: auto;
+      margin-left: 8px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    button {
+      margin-top: 18px;
+      padding: 9px;
+      width: 100%;
+      background-color: #333;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <h2>Create Account</h2>
+      <form>
+        <label>Name</label>
+        <input type="text" required>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Age</label>
+        <input type="range" min="10" max="100" value="20"
+               oninput="ageVal.value=this.value">
+        <output id="ageVal">20</output>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Website</label>
+        <input type="url">
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+
+
